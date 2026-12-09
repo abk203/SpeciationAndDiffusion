@@ -1,0 +1,12 @@
+scaled     d= 16 slope: Eq10 -0.062 nn -0.087 fe -0.038 | off nn +0.140 fe -0.100
+scaled     d= 32 slope: Eq10 -0.075 nn -0.097 fe -0.049 | off nn +0.152 fe -0.136
+scaled     d= 64 slope: Eq10 -0.082 nn -0.101 fe -0.065 | off nn +0.154 fe -0.165
+raw        d= 32 slope: Eq10 -0.075 nn -0.094 fe -0.049 | off nn +0.049 fe -0.136
+steps500   d= 32 slope: Eq10 -0.075 nn -0.100 fe -0.047 | off nn +0.160 fe -0.143
+steps2000  d= 32 slope: Eq10 -0.075 nn -0.099 fe -0.053 | off nn +0.153 fe -0.139
+fe0.03     d= 32 slope: Eq10 -0.075 nn -0.097 fe -0.054 | off nn +0.152 fe -0.177
+fe0.10     d= 32 slope: Eq10 -0.075 nn -0.097 fe -0.050 | off nn +0.152 fe -0.068
+d128       d=128 slope: Eq10 -0.086 nn -0.109 fe -0.050 | off nn +0.162 fe -0.179
+phic16     d= 16 slope: Eq10 -0.062 nn -0.086 fe -0.037 phiC -0.079 off +0.042 | off nn +0.138 fe -0.102
+np20k      d= 32 slope: Eq10 -0.075 nn -0.098 fe -0.044 | off nn +0.156 fe -0.145
+d256       d=256 slope: Eq10 -0.087 nn -0.114 fe -0.076 | off nn +0.168 fe -0.138
